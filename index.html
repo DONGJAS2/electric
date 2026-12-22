@@ -1,4 +1,111 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>전기요금 계산기 · 가전제품 전기세 | 계산모아24</title><meta name="description" content="주택용 저압·고압 누진 전기요금과 가전제품 사용량, 추가 전기세를 계산합니다."><link rel="canonical" href="https://electric.calcmoa24.com/"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9264947296424606" crossorigin="anonymous"></script><style> *{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#17263a;font:16px/1.65 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:24px}section{background:white;border:1px solid #dce2ea;border-radius:16px;padding:24px;margin:18px 0}h1{font-size:30px;line-height:1.3}h2{font-size:22px}a{color:#15569b}label{display:block;margin:12px 0}input,select,button{font:inherit;width:100%;padding:10px;border:1px solid #aab8c8;border-radius:8px;background:white}button{background:#15569b;color:white;border:0;cursor:pointer}output{display:block;background:#edf4ff;padding:16px;border-radius:10px;margin-top:16px}strong{font-size:25px}table{width:100%;border-collapse:collapse}td,th{padding:7px;text-align:left;border-bottom:1px solid #ddd}small{color:#536477}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:550px){.grid{grid-template-columns:1fr}main{padding:12px}section{padding:16px}}</style></head><body><main><a href="https://calcmoa24.com/">← 계산모아24 홈</a><h1>전기요금·가전제품 전기세 계산기</h1><p>2026년 4분기 요율 참고 · 일반 주택용 예상 청구액</p><section><h2>월 전기요금 계산</h2><form id="bill"><div class="grid"><label>월 사용량 (kWh)<input id="usage" type="number" min="0" max="100000" step="1" value="350" required></label><label>계약 종류<select id="kind"><option value="low">주택용 저압</option><option value="high">주택용 고압</option></select></label><label>계절<select id="season"><option value="normal">기타 (3~6월, 9~11월)</option><option value="summer">여름 (7~8월)</option><option value="winter">겨울 (12~2월)</option></select></label><label>연료비조정단가 (원/kWh)<input id="fuel" type="number" min="-5" max="5" step="0.1" value="5" required></label></div><button>예상 전기요금 계산</button></form><output id="result" aria-live="polite"></output><p><small>고압 슈퍼유저 단가는 자료 간 불일치로 1,000kWh 초과 여름·겨울 계산을 제한합니다. 복지할인, TV 수신료, 공용전기, 검침기간 안분은 제외합니다.</small></p></section><section><h2>가전제품 추가 전기세</h2><p>위 월 사용량에 가전제품 사용량을 추가했을 때의 요금 차이를 계산합니다.</p><form id="device"><div class="grid"><label>평균 소비전력 (W)<input id="watts" type="number" min="0" max="100000" step="any" value="1000" required></label><label>하루 사용시간<input id="hours" type="number" min="0" max="24" step="any" value="2" required></label><label>월 사용일수<input id="days" type="number" min="0" max="31" step="1" value="30" required></label></div><button>추가 전기세 계산</button></form><output id="extra" aria-live="polite"></output><small>냉장고·에어컨 등은 실제 평균 소비전력을 입력하세요. 추가 사용량은 고지서 단위인 정수 kWh로 반올림합니다.</small></section><section><h2>계산 기준과 요금표</h2><table><thead><tr><th>구간</th><th>저압 기본 / 원·kWh</th><th>고압 기본 / 원·kWh</th></tr></thead><tbody><tr><td>1단계</td><td>910 / 120</td><td>730 / 105</td></tr><tr><td>2단계</td><td>1,600 / 214.6</td><td>1,260 / 174</td></tr><tr><td>3단계</td><td>7,300 / 307.3</td><td>6,060 / 242.3</td></tr></tbody></table><p>기타계절 200·400kWh, 여름 300·450kWh 경계. 기본요금은 최종 구간 하나만 적용하고 전력량요금은 구간별 합산합니다. 저압 여름·겨울 1,000kWh 초과분은 736.2원/kWh. 기후환경요금 9원/kWh, 부가세 10%, 기금 2.7%(2025년 7월부터). 전력량요금 원 미만 절사, 부가세 원 단위 반올림, 기금 및 최종 청구액 10원 미만 절사. 저압 최저 전기요금 1,000원 적용.</p><p>예: 기타계절 저압 350kWh, 연료비 5원 기준 70,640원.</p><p>참고 자료: <a href="https://online.kepco.co.kr/">한전ON (공식 확인처)</a> · <a href="https://www.law.go.kr/법령/전기사업법시행령">전기사업법 시행령</a> · <a href="https://www.ecokkorea.kr/electric-bill-calculator">요금표 및 계산 사례</a> · <a href="https://pinda.kr/rates">요율 참고표</a>. 2026-12-16 작성. 공식 최신 원문 직접 대조는 미완료이며 실제 고지서가 우선합니다.</p></section><section><h2>개인정보 및 이용 안내</h2><p>계산 입력값은 브라우저에서 처리되며 이 사이트의 계산 코드가 서버에 저장하지 않습니다. Google 광고 서비스는 쿠키 등을 사용할 수 있습니다. <a href="https://policies.google.com/technologies/ads?hl=ko">Google 광고 개인정보 안내</a>. 계산 결과는 참고용입니다.</p></section></main><script>
-function calc(u,k,s,f){if(k==='high'&&s!=='normal'&&u>1000)throw Error('고압 슈퍼유저 구간은 한전ON에서 확인해 주세요.');let a=s==='summer'?300:200,b=s==='summer'?450:400, rates=k==='low'?[1200,2146,3073]:[1050,1740,2423], bases=k==='low'?[910,1600,7300]:[730,1260,6060], tier=u<=a?0:u<=b?1:2, base=bases[tier], superU=k==='low'&&s!=='normal'?Math.max(0,u-1000):0;let energy=Math.floor((Math.min(u,a)*rates[0]+Math.max(0,Math.min(u,b)-a)*rates[1]+Math.max(0,u-b-superU)*rates[2]+superU*7362)/10),climate=u*9, fuel=Math.floor(u*f+1e-8), subtotal=Math.max(k==='low'?1000:0,base+energy+climate+fuel),vat=Math.round(subtotal/10),fund=Math.floor(subtotal*27/10000)*10,total=Math.floor((subtotal+vat+fund)/10)*10;return {base,energy,climate,fuel,subtotal,vat,fund,total};}
-const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('ko-KR')+'원', args=()=>[Number($('usage').value),$('kind').value,$('season').value,Number($('fuel').value)];function show(){try{let r=calc(...args());$('result').innerHTML='<strong>'+fmt(r.total)+'</strong><table>'+[['기본요금',r.base],['전력량요금',r.energy],['기후환경요금',r.climate],['연료비조정',r.fuel],['전기요금계 (최저요금 반영)',r.subtotal],['부가세',r.vat],['전력산업기반기금',r.fund]].map(([a,b])=>'<tr><td>'+a+'</td><td>'+fmt(b)+'</td></tr>').join('')+'</table>';}catch(e){$('result').textContent=e.message;}}function extra(){try{if(!$('bill').reportValidity())return;let a=args(),u=Number($('watts').value)*Number($('hours').value)*Number($('days').value)/1000,old=calc(...a).total;a[0]+=Math.round(u);let n=calc(...a).total;$('extra').innerHTML='추가 사용량 '+u.toLocaleString('ko-KR',{maximumFractionDigits:3})+' kWh<br><strong>'+fmt(n-old)+'</strong><br>추가 후 예상 총요금 '+fmt(n);}catch(e){$('extra').textContent=e.message;}}$('bill').addEventListener('submit',e=>{e.preventDefault();show();$('extra').textContent='가전제품 추가 요금을 다시 계산해 주세요.';});$('device').addEventListener('submit',e=>{e.preventDefault();extra();});show();extra();
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>전기요금 계산기 · 가전제품 전기세 | 계산모아24</title><meta name="description" content="주택용 저압·고압 누진 전기요금과 가전제품 사용량, 추가 전기세를 계산합니다."><link rel="canonical" href="https://electric.calcmoa24.com/"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9264947296424606" crossorigin="anonymous"></script><style> *{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#17263a;font:16px/1.65 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:24px}section{background:white;border:1px solid #dce2ea;border-radius:16px;padding:24px;margin:18px 0}h1{font-size:30px;line-height:1.3}h2{font-size:22px}a{color:#15569b}label{display:block;margin:12px 0}input,select,button{font:inherit;width:100%;padding:10px;border:1px solid #aab8c8;border-radius:8px;background:white}button{background:#15569b;color:white;border:0;cursor:pointer}output{display:block;background:#edf4ff;padding:16px;border-radius:10px;margin-top:16px}strong{font-size:25px}table{width:100%;border-collapse:collapse}td,th{padding:7px;text-align:left;border-bottom:1px solid #ddd}small{color:#536477}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:550px){.grid{grid-template-columns:1fr}main{padding:12px}section{padding:16px}}output{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}output td:last-child{text-align:right;font-weight:600}output p{margin:.6em 0}summary{cursor:pointer;color:#154d86;font-weight:650}details{margin:1em 0}td,th{overflow-wrap:anywhere}h2{line-height:1.4}#power-guide tbody th{font-weight:600}#power-guide td{text-align:right}#power-guide th:not(:first-child){text-align:right}small{font-size:.9rem}input,select{min-width:0;color:#17263a}.grid label{min-width:0}#result:empty,#extra:empty{display:none}@media(max-width:450px){output{padding:12px}td,th{padding:6px 3px}#power-guide table{font-size:.92rem}}</style><style>
+.cm-read,.cm-links{box-sizing:border-box;max-width:880px;width:calc(100% - 32px);margin:20px auto 26px;grid-column:1/-1;text-align:left;color:#183047;font:1rem/1.8 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.cm-read{padding:clamp(18px,4vw,32px);border:1px solid #d5e1e9;border-radius:16px;background:#fff}
+.cm-read .cm-kicker,.cm-links strong{display:block;color:#08645c;font-size:.87rem;font-weight:760;letter-spacing:.025em}
+.cm-read h2{font-size:clamp(1.26rem,3.6vw,1.55rem);font-weight:780;color:#132d47;margin:6px 0 14px;line-height:1.45;letter-spacing:-.035em}
+.cm-read p{font-size:1rem;line-height:1.8;color:#293f53;margin:10px 0 14px}
+.cm-read .cm-sum{background:#edf8f5;color:#134944;padding:16px 18px;border-left:4px solid #168276;border-radius:2px 10px 10px 2px;font-weight:600;font-variant-numeric:tabular-nums}
+.cm-read details{margin:18px 0 0;border-top:1px solid #dbe5e9;padding:14px 0 0}
+.cm-read summary{cursor:pointer;font-weight:740;line-height:1.6;color:#123556}
+.cm-read a,.cm-links a{font-size:.95rem;color:#13528a;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.cm-read .cm-source{margin-bottom:0;font-size:.93rem}
+.cm-read button.cm-try{border-radius:9px;line-height:1.5;border:1px solid #066c65;display:inline-block;cursor:pointer;font-size:1rem;width:auto;color:white;background:#066c65;margin:3px 0;padding:10px 18px;font-weight:700}
+.cm-links{border-top:1px solid #c6d6e0;padding:18px 4px 0}
+.cm-links a{display:inline-block;margin:4px 17px 6px 0;padding:4px 0}
+.cm-links .cm-home{font-weight:700;color:#163954}
+.cm-top{display:block;font-weight:650;font-size:.96rem;color:inherit;text-underline-offset:3px;margin-bottom:6px}
+.cm-back{display:block;margin:4px 0 12px;font-size:.95rem;color:#16538a}
+.cm-read a:focus-visible,.cm-try:focus-visible,.cm-links a:focus-visible{outline:3px solid #dd8111;outline-offset:3px}
+.cm-read,.cm-links,section,form{scroll-margin-top:20px}
+.cm-read [hidden]{display:none!important}
+@media(max-width:560px){.cm-read,.cm-links{width:calc(100% - 24px)}.cm-links a{display:block}.cm-read .cm-sum{padding:14px}}
+</style></head><body><main><a href="https://calcmoa24.com/">← 계산모아24 홈</a><h1>전기요금·가전제품 전기세 계산기</h1>
+<p>고지서의 월 사용량과 계약 종류를 넣으면 각 누진 구간에서 몇 kWh를 썼는지 확인할 수 있습니다. 새 가전을 들일 때는 아래에서 사용 전후의 예상 청구액도 비교해 보세요.</p>
+<section>
+<h2>월 전기요금 계산</h2>
+<p>아파트는 관리비 명세서나 관리사무소에서 세대별 요금에 적용하는 저압·고압 구분을 확인하세요. 검침 기간이 두 계절에 걸치면 실제 요금과 차이가 납니다.</p>
+<form id="bill"><div class="grid"><label>월 사용량 (kWh)<input id="usage" type="number" min="0" max="100000" step="1" value="350" required></label><label>계약 종류<select id="kind"><option value="low">주택용 저압</option><option value="high">주택용 고압</option></select></label><label>계절<select id="season"><option value="normal">기타 (3~6월, 9~11월)</option><option value="summer">여름 (7~8월)</option><option value="winter">겨울 (12~2월)</option></select></label><label>연료비조정단가 (원/kWh)<input id="fuel" type="number" min="-5" max="5" step="0.1" value="5" required></label></div><p><small>초기값은 2026년 10~12월 한전 공지에 따른 +5원/kWh입니다. 다른 분기는 해당 기간의 단가를 입력하세요. 계절을 바꿔도 연료비 단가는 그대로 유지됩니다.</small></p><button>예상 전기요금 계산</button></form><output id="result" aria-live="polite"></output><p><small>일반 가정의 한 달 전체 사용을 가정합니다. 복지할인, TV 수신료, 공용전기, 이사 정산과 일수 안분은 제외합니다. 한 달 안에 계절이 바뀌거나 전기사용을 시작·종료해 일수별 정산이 필요하면 1,000kWh 초과 요금의 적용 여부와 기준 사용량이 달라질 수 있습니다.</small></p></section><section><h2>가전제품 추가 전기세</h2><p>월 사용량에는 가전을 추가하기 전의 사용량을 넣어야 합니다. 이미 해당 가전을 쓴 달의 사용량을 그대로 넣으면 요금이 중복 계산됩니다.</p><form id="device"><div class="grid"><label>평균 소비전력 (W)<input id="watts" type="number" min="0" max="100000" step="any" value="1000" required></label><label>하루 몇 시간 쓰나요?<input id="hours" type="number" min="0" max="24" step="any" value="2" required></label><label>월 사용일수<input id="days" type="number" min="0" max="31" step="1" value="30" required></label></div><button>추가 전기세 계산</button></form><output id="extra" aria-live="polite"></output>
+<p><small>30분은 0.5시간으로 입력하세요. 소비전력이 달라지는 에어컨 등은 실제 평균값을 넣습니다. 추가 사용량은 요금 비교를 위해 1kWh 단위로 반올림하므로 아주 작은 변화는 0원으로 표시될 수 있습니다.</small></p>
+</section>
+<div id="case"></div><section id="power-guide">
+<h2>똑같은 60kWh를 더 써도 왜 요금이 다를까요?</h2>
+<p>평균 1,000W인 온풍기를 하루 2시간씩 30일 켜면 1,000 × 2 × 30 ÷ 1,000 = 60kWh가 더해집니다. 12월에 같은 온풍기를 쓰는 저압 두 가구를 비교해 보겠습니다.</p>
+<table><thead><tr><th scope="col">월 사용량 변화</th><th scope="col">예상 청구액</th><th scope="col">추가 비용</th></tr></thead>
+<tbody><tr><th scope="row">250 → 310kWh</th><td>44,880원 → 60,340원</td><td>15,460원</td></tr>
+<tr><th scope="row">350 → 410kWh</th><td>70,640원 → 93,570원</td><td>22,930원</td></tr></tbody></table>
+<p>첫 집은 60kWh 전부가 2단계에 들어갑니다. 둘째 집은 50kWh만 2단계에 들어가고 나머지 10kWh는 3단계에 들어갑니다. 이때 기본요금도 1,600원에서 7,300원으로 오릅니다. 두 집의 추가 비용 차이는 세금과 기금을 포함해 7,470원입니다.</p>
+<p>둘째 집에서 이번 달 사용량을 400kWh에 맞추려면 50kWh만 더 쓸 수 있습니다. 같은 온풍기를 매일 2시간씩 켠다면 25일 분량입니다. 다른 전기 사용량이 그대로일 때의 예시입니다.</p>
+<small>두 사례 모두 2026년 12월 한 달, 연료비조정단가 +5원/kWh, 기후환경요금 9원/kWh, 별도 할인 없음으로 가정했습니다.</small>
+</section>
+<section><h2>한 달 요금 계산 기준</h2>
+<p>7~8월에는 300kWh와 450kWh, 나머지 달에는 200kWh와 400kWh가 누진 경계입니다. 기본요금은 도달한 단계에서 한 번만 적용하고, 전력량요금은 각 구간 사용분에 해당 단가를 곱해 더합니다.</p>
+<table><thead><tr><th scope="col">구간</th><th scope="col">저압<br>기본료 / 단가</th><th scope="col">고압<br>기본료 / 단가</th></tr></thead><tbody>
+<tr><th scope="row">1단계</th><td>910 / 120</td><td>730 / 105</td></tr>
+<tr><th scope="row">2단계</th><td>1,600 / 214.6</td><td>1,260 / 174</td></tr>
+<tr><th scope="row">3단계</th><td>7,300 / 307.3</td><td>6,060 / 242.3</td></tr>
+</tbody></table>
+<small>기본료는 월 기준 원 단위, 단가는 원/kWh입니다. 7~8월과 12~2월에 월 1,000kWh를 넘긴 경우 초과분에만 저압 736.2원/kWh, 고압 601.3원/kWh를 적용합니다. 고압에서 1,020kWh를 썼다면 이 단가를 적용하는 양은 20kWh입니다.</small>
+<details><summary>부가세와 기금은 어떻게 계산하나요?</summary>
+<p>기본요금, 전력량요금, 기후환경요금(9원/kWh), 연료비조정요금을 합칩니다. 저압은 이 합계에 월 최저요금 1,000원을 적용합니다. 부가세는 합계의 10%, 전력산업기반기금은 합계의 2.7%입니다.</p>
+<p>이 계산기는 전력량요금과 연료비조정요금의 원 미만을 버리고, 부가세는 원 단위로 반올림합니다. 기금과 최종 청구액은 각각 10원 미만을 버립니다. 사용량 검침과 세부 항목의 끝수 처리에 따라 고지서와 차이가 생길 수 있습니다.</p></details>
+<h3>단가와 적용 기간 확인</h3>
+<ul>
+<li><a href="https://www.easylaw.go.kr/CSP/csp2/issueQa/getIssueQaDetail.do?issueqaSeq=407&amp;lang=ko#page=2">법제처 생활법령정보의 주택용 저압 요금표</a>와 <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00401.jsp">한전 월간 전기요금표 별표 1</a>을 참고했습니다. 여름·겨울 1,000kWh 초과분은 한전 별표 1의 월간 전기요금표(C, 2025년 1월 1일 적용) 제1호에서 저압과 고압 단가를 각각 확인했습니다. 저압 여름철 3단계는 생활법령정보와 <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/H/C/CYHCHP00206.jsp">한전 누진제 안내</a>의 307.3원/kWh를 사용합니다.</li>
+<li><a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759">한국전력 2026년 4분기 연료비조정단가 공지</a>와 <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/H/C/CYHCHP00211.jsp">기후환경요금 안내</a></li>
+<li><a href="https://www.law.go.kr/법령/전기사업법시행령/제36조">전기사업법 시행령 제36조</a>의 기금 부담률 1천분의 27을 적용합니다.</li>
+</ul>
+<p>이 계산기는 변경된 요율을 자동으로 불러오지 않습니다. 계산하려는 달에 요금표가 달라졌거나 검침일에 따른 일수 계산이 필요하면 <a href="https://online.kepco.co.kr/">한전ON</a>에서 계약별 청구 내역을 확인하세요.</p>
+</section>
+<div class="cm-links" role="navigation" aria-label="관련 계산기"><strong>함께 쓰면 좋은 계산기</strong><a href="https://unit.calcmoa24.com/">단위 변환 계산기</a><a href="https://percent.calcmoa24.com/">퍼센트·증감률 계산기</a><a href="https://price.calcmoa24.com/">할인·가격 비교 계산기</a><br><a class="cm-home" href="https://calcmoa24.com/#tools">전체 계산기 보기</a><a href="https://calcmoa24.com/#guides">생활 속 계산 사례</a><a href="https://calcmoa24.com/#privacy">개인정보 및 광고 안내</a></div><section><h2>개인정보 및 이용 안내</h2><p>계산 입력값은 브라우저에서 처리되며 이 사이트의 계산 코드가 서버에 저장하지 않습니다. Google 광고 서비스는 쿠키 등을 사용할 수 있습니다. <a href="https://policies.google.com/technologies/ads?hl=ko">Google 광고 개인정보 안내</a>. 계산 결과는 참고용입니다.</p></section></main><script>
+
+function calc(u,k,s,f){
+  if(!Number.isSafeInteger(u)||u<0||u>100000||!Number.isFinite(f)||f< -5||f>5||
+     Math.abs(f*10-Math.round(f*10))>1e-8||!['low','high'].includes(k)||!['normal','summer','winter'].includes(s))
+    throw Error('사용량은 0~100,000kWh의 정수, 연료비조정단가는 -5~5원 범위에서 소수 첫째 자리까지 입력하세요.');
+
+  const a=s==='summer'?300:200,b=s==='summer'?450:400;
+  const rates=k==='low'?[1200,2146,3073,7362]:[1050,1740,2423,6013];
+  const bases=k==='low'?[910,1600,7300]:[730,1260,6060];
+  const tier=u<=a?0:u<=b?1:2,base=bases[tier];
+  const superU=s!=='normal'?Math.max(0,u-1000):0;
+  const bands=[Math.min(u,a),Math.max(0,Math.min(u,b)-a),Math.max(0,u-b-superU),superU];
+  const energy=Math.floor(bands.reduce((sum,n,i)=>sum+n*rates[i],0)/10);
+  const climate=u*9,fuel=Math.trunc(u*Math.round(f*10)/10)||0;
+  const subtotal=Math.max(k==='low'?1000:0,base+energy+climate+fuel);
+  const vat=Math.round(subtotal/10),fund=Math.floor(subtotal*27/10000)*10,total=Math.floor((subtotal+vat+fund)/10)*10;
+  return {base,energy,climate,fuel,subtotal,vat,fund,total,bands,rates,tier,next:[a,b,null][tier]};
+}
+const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('ko-KR')+'원';
+const args=()=>[$('usage').valueAsNumber,$('kind').value,$('season').value,$('fuel').valueAsNumber];
+function show(){
+  try{
+    const a=args(),r=calc(...a);
+    const bands=r.bands.map((v,i)=>v?v+'kWh × '+r.rates[i]/10+'원':'').filter(Boolean).join(' + ');
+    const gap=r.next===null?(r.bands[3]?' · 1,000kWh 초과 요금 적용량 '+r.bands[3]+'kWh':''): ' · '+r.next+'kWh까지 남은 사용량 '+(r.next-a[0])+'kWh';
+    $('result').innerHTML='<strong>'+fmt(r.total)+'</strong><p>기본요금 '+(r.tier+1)+'단계'+gap+'</p>'+
+      (bands?'<p>전력량요금 산식<br>'+bands+'</p>':'')+
+      '<table><tbody>'+[['기본요금',r.base],['전력량요금',r.energy],['기후환경요금',r.climate],['연료비조정',r.fuel],['전기요금계',r.subtotal],['부가세',r.vat],['전력산업기반기금',r.fund]].map(([key,v])=>'<tr><td>'+key+'</td><td>'+fmt(v)+'</td></tr>').join('')+'</tbody></table>'+
+      (r.subtotal>r.base+r.energy+r.climate+r.fuel?'<p>저압 월 최저요금 1,000원을 적용했습니다.</p>':'');
+    return r;
+  }catch(e){$('result').textContent=e.message;return null;}
+}
+function extra(){
+  if(!$('bill').reportValidity()||!$('device').reportValidity())return;
+  const old=show();
+  if(!old){$('extra').textContent='위 월 사용량과 계산 가능 범위를 확인해 주세요.';return;}
+  try{
+    const a=args(),u=$('watts').valueAsNumber*$('hours').valueAsNumber*$('days').valueAsNumber/1000;
+    const added=Math.round(Number(u.toPrecision(14)));
+    a[0]+=added;
+    const n=calc(...a);
+    $('extra').innerHTML='추가 전기세 <strong>'+fmt(n.total-old.total)+'</strong><p>가전 사용량 '+u.toLocaleString('ko-KR',{maximumFractionDigits:4})+'kWh를 반올림해 '+added+'kWh로 계산했습니다.</p>'+
+      '사용량 '+(a[0]-added)+' → '+a[0]+'kWh<br>예상 청구액 '+fmt(old.total)+' → '+fmt(n.total)+
+      (old.tier!==n.tier?'<p>기본요금이 '+(old.tier+1)+'단계에서 '+(n.tier+1)+'단계로 올라 '+fmt(n.base-old.base)+' 증가합니다.</p>':'');
+  }catch(e){$('extra').textContent=e.message;}
+}
+$('bill').addEventListener('input',()=>{$('result').textContent='변경한 조건으로 다시 계산해 주세요.';$('extra').textContent='';});
+$('device').addEventListener('input',()=>{$('extra').textContent='변경한 조건으로 다시 계산해 주세요.';});
+$('bill').addEventListener('submit',e=>{e.preventDefault();show();$('extra').textContent='가전제품 추가 요금을 다시 계산해 주세요.';});
+$('device').addEventListener('submit',e=>{e.preventDefault();extra();});
+extra();
 </script></body></html>
